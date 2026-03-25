@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hoysala Hotel – Luxury Comfort in the Heart of Dharwad</title>
+  <meta name="description" content="Experience luxury comfort at Hoysala Hotel, Dharwad's finest 3-star hotel offering premium amenities and exceptional hospitality." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== NAVIGATION ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-img"><img src="images/cropped_circle_image.png" alt=""></span>
+        <span class="logo-ornament">✦</span>
+        <span class="logo-text">Hoysala Hotel</span>
+        <span class="logo-ornament">✦</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#amenities" class="nav-link">Amenities</a></li>
+        <li><a href="#rooms" class="nav-link">Rooms</a></li>
+        <li><a href="#gallery" class="nav-link">Gallery</a></li>
+        <li><a href="#location" class="nav-link">Location</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li><a href="#rooms" class="nav-cta">Book Now</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ========== HERO SECTION ========== -->
+  <section class="hero" id="home">
+    <!-- Animated background particles -->
+    <div class="hero-particles" id="heroParticles"></div>
+
+    <div class="hero-bg-overlay"></div>
+
+    <div class="hero-content" data-reveal>
+      <p class="hero-eyebrow">Welcome to</p>
+      <h1 class="hero-title">
+        <span class="hero-title-main">Hoysala</span>
+        <span class="hero-title-sub">Hotel</span>
+      </h1>
+      <p class="hero-tagline">Luxury Comfort in the Heart of Dharwad</p>
+      <div class="hero-meta">
+        <span class="hero-badge">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          3-Star Hotel
+        </span>
+        <span class="hero-separator">•</span>
+        <span class="hero-badge">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          Dharwad, Karnataka
+        </span>
+      </div>
+      <div class="hero-actions">
+        <a href="#rooms" class="btn btn-primary">Check Availability</a>
+        <a href="#about" class="btn btn-ghost">Discover More</a>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="scroll-indicator">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT SECTION ========== -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <span class="section-label">Our Story</span>
+        <h2 class="section-title">Where Heritage Meets Modern Luxury</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-image-wrap" data-reveal>
+          <div class="about-image">
+            <img src="images/exterior.jpg" alt="Hotel lobby" loading="lazy" />
+            <div class="about-image-badge glass-card">
+              <span class="badge-number">25+</span>
+              <span class="badge-text">Years of Excellence</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-content" data-reveal>
+          <div class="glass-card about-card">
+            <p class="about-text lead">
+              Nestled in the cultural heart of Dharwad, Hoysala Hotel is a testament to timeless elegance and contemporary comfort. Named after the legendary Hoysala dynasty that shaped Karnataka's heritage, we blend classical warmth with modern sophistication.
+            </p>
+            <p class="about-text">
+              Every corner of our hotel tells a story — from the intricately designed lobby to the serene garden views, from the aromas of our award-winning restaurant to the quiet luxury of our well-appointed rooms.
+            </p>
+            <div class="about-stats">
+              <div class="stat">
+                <span class="stat-num">48</span>
+                <span class="stat-label">Rooms</span>
+              </div>
+              <div class="stat-divider"></div>
+              <div class="stat">
+                <span class="stat-num">11</span>
+                <span class="stat-label">Amenities</span>
+              </div>
+              <div class="stat-divider"></div>
+              <div class="stat">
+                <span class="stat-num">4.8</span>
+                <span class="stat-label">Rating</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== AMENITIES SECTION ========== -->
+  <section class="amenities section" id="amenities">
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <span class="section-label">What We Offer</span>
+        <h2 class="section-title">Premium Amenities</h2>
+        <p class="section-subtitle">Everything you need for a perfect stay, thoughtfully curated for your comfort.</p>
+      </div>
+
+      <div class="amenities-grid">
+
+        <div class="amenity-card glass-card" data-reveal>
+          <div class="amenity-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><circle cx="12" cy="20" r="1" fill="currentColor"/></svg>
+          </div>
+          <h3 class="amenity-name">Free Wi-Fi</h3>
+          <p class="amenity-desc">High-speed internet throughout the property</p>
+        </div>
+
+        <div class="amenity-card glass-card" data-reveal>
+          <div class="amenity-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
+          </div>
+          <h3 class="amenity-name">Breakfast</h3>
+          <p class="amenity-desc">Complimentary daily breakfast buffet</p>
+        </div>
+
+        <div class="amenity-card glass-card" data-reveal>
+          <div class="amenity-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="3" width="15" height="13" rx="2"/><path d="M16 8h4l3 5v3h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+          </div>
+          <h3 class="amenity-name">Free Parking</h3>
+          <p class="amenity-desc">Secure on-site parking for all guests</p>
+        </div>
+
+        <div class="amenity-card glass-card" data-reveal>
+          <div class="amenity-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/><path d="M8 14h.01"/><path d="M16 10h.01"/><path d="M12 18h.01"/></svg>
+          </div>
+          <h3 class="amenity-name">Accessible Rooms</h3>
+          <p class="amenity-desc">Fully equipped for differently-abled guests</p>
+        </div>
+
+        
+
+        <div class="amenity-card glass-card" data-reveal>
+          <div class="amenity-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 8h2a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2h-2v4l-4-4H9a1.994 1.994 0 0 1-1.414-.586"/><path d="M7 4h-2a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2v4l4-4h4a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2H7z"/></svg>
+          </div>
+          <h3 class="amenity-name">Air Conditioning</h3>
+          <p class="amenity-desc">Climate control in all rooms & common areas</p>
+        </div>
+
+        <div class="amenity-card glass-card" data-reveal>
+          <div class="amenity-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+          </div>
+          <h3 class="amenity-name">Laundry Service</h3>
+          <p class="amenity-desc">Same-day laundry & dry cleaning</p>
+        </div>
+
+        <div class="amenity-card glass-card" data-reveal>
+          <div class="amenity-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 11l19-9-9 19-2-8-8-2z"/></svg>
+          </div>
+          <h3 class="amenity-name">Room Service</h3>
+          <p class="amenity-desc">24/7 in-room dining experience</p>
+        </div>
+
+        <div class="amenity-card glass-card" data-reveal>
+          <div class="amenity-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <h3 class="amenity-name">Child Friendly</h3>
+          <p class="amenity-desc">Kids' activities and family-friendly spaces</p>
+        </div>
+
+        <div class="amenity-card glass-card" data-reveal>
+          <div class="amenity-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2v0a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></svg>
+          </div>
+          <h3 class="amenity-name">Restaurant</h3>
+          <p class="amenity-desc">Multi-cuisine dining with local specialties</p>
+        </div>
+
+        <div class="amenity-card glass-card" data-reveal>
+          <div class="amenity-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+          </div>
+          <h3 class="amenity-name">Airport Shuttle</h3>
+          <p class="amenity-desc">Complimentary pick-up & drop service</p>
+        </div>
+
+        <div class="amenity-card glass-card" data-reveal>
+          <div class="amenity-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          </div>
+          <h3 class="amenity-name">Fitness Center</h3>
+          <p class="amenity-desc">Fully-equipped modern gym facilities</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ROOMS SECTION ========== -->
+  <section class="rooms section" id="rooms">
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <span class="section-label">Accommodations</span>
+        <h2 class="section-title">Our Rooms & Suites</h2>
+        <p class="section-subtitle">Choose from our thoughtfully designed spaces crafted for rest and rejuvenation.</p>
+      </div>
+
+      <div class="rooms-grid">
+
+        <!-- Room 1 -->
+        <div class="room-card glass-card" data-reveal>
+          <div class="room-image-wrap">
+            <img src="images/room1.jpg" alt="Deluxe Room" loading="lazy" class="room-image" />
+            <div class="room-tag">Most Popular</div>
+          </div>
+          <div class="room-content">
+            <div class="room-header">
+              <h3 class="room-name">Deluxe Room</h3>
+              <div class="room-price">
+                <span class="price-from">from</span>
+                <span class="price-amount">₹2,499</span>
+                <span class="price-per">/night</span>
+              </div>
+            </div>
+            <p class="room-desc">Elegant 28 sqm room with garden views, featuring plush king-size bed, rain shower, and premium furnishings.</p>
+            <ul class="room-features">
+              <li>King Bed</li>
+              <li>28 sqm</li>
+              <li>Garden View</li>
+              <li>Free Wi-Fi</li>
+            </ul>
+            <a href="#contact" class="btn btn-primary btn-full">Book Now</a>
+          </div>
+        </div>
+
+        <!-- Room 2 -->
+        <div class="room-card glass-card" data-reveal>
+          <div class="room-image-wrap">
+            <img src="images/room2.jpg" alt="Executive Suite" loading="lazy" class="room-image" />
+            <div class="room-tag premium">Luxury Pick</div>
+          </div>
+          <div class="room-content">
+            <div class="room-header">
+              <h3 class="room-name">Executive Suite</h3>
+              <div class="room-price">
+                <span class="price-from">from</span>
+                <span class="price-amount">₹4,999</span>
+                <span class="price-per">/night</span>
+              </div>
+            </div>
+            <p class="room-desc">Spacious 55 sqm suite with separate living room, panoramic city views, in-room jacuzzi, and dedicated butler service.</p>
+            <ul class="room-features">
+              <li>King Bed</li>
+              <li>55 sqm</li>
+              <li>City View</li>
+              <li>Jacuzzi</li>
+            </ul>
+            <a href="#contact" class="btn btn-primary btn-full">Book Now</a>
+          </div>
+        </div>
+
+        <!-- Room 3 -->
+        <div class="room-card glass-card" data-reveal>
+          <div class="room-image-wrap">
+            <img src="images/room3.jpg" alt="Family Room" loading="lazy" class="room-image" />
+            <div class="room-tag family">Family Choice</div>
+          </div>
+          <div class="room-content">
+            <div class="room-header">
+              <h3 class="room-name">Family Room</h3>
+              <div class="room-price">
+                <span class="price-from">from</span>
+                <span class="price-amount">₹3,499</span>
+                <span class="price-per">/night</span>
+              </div>
+            </div>
+            <p class="room-desc">Comfortable 40 sqm room with two bedrooms, kid-friendly amenities, connecting rooms available, and safe play area.</p>
+            <ul class="room-features">
+              <li>2 Bedrooms</li>
+              <li>40 sqm</li>
+              <li>Pool View</li>
+              <li>Kids Zone</li>
+            </ul>
+            <a href="#contact" class="btn btn-primary btn-full">Book Now</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== GALLERY SECTION ========== -->
+  <section class="gallery section" id="gallery">
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <span class="section-label">Moments at Hoysala</span>
+        <h2 class="section-title">Photo Gallery</h2>
+      </div>
+    </div>
+
+    <div class="gallery-grid" data-reveal>
+
+      <div class="gallery-item large">
+        <img src="images/f1.jpg" alt="Hotel exterior" loading="lazy" />
+        <div class="gallery-overlay"><span>paneer</span></div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="images/f2.jpg" alt="Swimming pool" loading="lazy" />
+        <div class="gallery-overlay"><span>masala dosa</span></div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="images/f3.jpg" alt="Restaurant" loading="lazy" />
+        <div class="gallery-overlay"><span>gobi manchuri</span></div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="images/f4.jpg" alt="Spa" loading="lazy" />
+        <div class="gallery-overlay"><span>ice cream</span></div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="images/f5.jpg" alt="Hotel lobby" loading="lazy" />
+        <div class="gallery-overlay"><span>idli</span></div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========== LOCATION SECTION ========== -->
+  <section class="location section" id="location">
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <span class="section-label">Find Us</span>
+        <h2 class="section-title">Our Location</h2>
+        <p class="section-subtitle">Centrally located in Dharwad for easy access to all major landmarks.</p>
+      </div>
+
+      <div class="location-grid" data-reveal>
+        <div class="location-info glass-card">
+          <h3 class="location-title">Getting Here</h3>
+          <ul class="location-list">
+            <li class="location-item">
+              <div class="loc-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <strong>Address</strong>
+                <p>Station Road, Near District Court,<br>Dharwad – 580001, Karnataka</p>
+              </div>
+            </li>
+            <li class="location-item">
+              <div class="loc-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="3" width="15" height="13" rx="2"/><path d="M16 8h4l3 5v3h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+              </div>
+              <div>
+                <strong>From Hubli Airport</strong>
+                <p>25 km · ~35 minutes<br>Shuttle service available</p>
+              </div>
+            </li>
+            <li class="location-item">
+              <div class="loc-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 11.8-8 11.8z"/></svg>
+              </div>
+              <div>
+                <strong>City Center</strong>
+                <p>2 km from Bus Stand<br>1.5 km from Railway Station</p>
+              </div>
+            </li>
+          </ul>
+          <a href="https://www.google.com/maps/place/Hotel+Hoysala/@15.454036,75.002952,21z/data=!4m10!3m9!1s0x3bb8cd7c6cd53843:0x7daabf4180aec73d!5m3!1s2026-03-14!4m1!1i2!8m2!3d15.4575454!4d75.0070759!16s%2Fg%2F1tk9p6cn?entry=ttu&g_ep=EgoyMDI2MDMxMC4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener" class="btn btn-primary" style="margin-top:1.5rem; display:inline-block;">
+            Open in Google Maps
+          </a>
+        </div>
+
+        <div class="map-wrap glass-card">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d30712.3!2d75.0078!3d15.4589!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bb8d77e3bf4de23%3A0xe4b2a2e9bfb5df97!2sDharwad%2C%20Karnataka!5e0!3m2!1sen!2sin!4v1"
+            width="100%"
+            height="100%"
+            style="border:0; border-radius: 16px;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Hoysala Hotel Location">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT SECTION ========== -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <span class="section-label">Get in Touch</span>
+        <h2 class="section-title">Contact Us</h2>
+        <p class="section-subtitle">We'd love to hear from you. Reach us through any of these channels.</p>
+      </div>
+
+      <div class="contact-grid">
+
+        <div class="contact-card glass-card" data-reveal>
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13 19.79 19.79 0 0 1 1.61 4.38 2 2 0 0 1 3.58 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.17 6.17l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </div>
+          <h3>Phone</h3>
+          <a href="tel:+918360001234" class="contact-value">+91 836 000 1234</a>
+          <p class="contact-note">Available 24/7</p>
+        </div>
+
+        <div class="contact-card glass-card" data-reveal>
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </div>
+          <h3>Email</h3>
+          <a href="mailto:reservations@hoysalahotel.com" class="contact-value">reservations@hoysalahotel.com</a>
+          <p class="contact-note">Response within 2 hours</p>
+        </div>
+
+        <div class="contact-card glass-card" data-reveal>
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <h3>Address</h3>
+          <p class="contact-value">Station Road, Dharwad – 580001</p>
+          <p class="contact-note">Karnataka, India</p>
+        </div>
+
+        <div class="contact-card glass-card whatsapp-card" data-reveal>
+          <div class="contact-icon whatsapp-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+          </div>
+          <h3>WhatsApp Booking</h3>
+          <a href="https://wa.me/918360001234?text=Hello!%20I'd%20like%20to%20book%20a%20room%20at%20Hoysala%20Hotel." target="_blank" rel="noopener" class="btn btn-whatsapp">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+            Chat on WhatsApp
+          </a>
+          <p class="contact-note">Instant booking assistance</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container footer-grid">
+
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <span class="logo-ornament">✦</span>
+            <span>Hoysala Hotel</span>
+            <span class="logo-ornament">✦</span>
+          </div>
+          <p class="footer-tagline">Luxury Comfort in the Heart of Dharwad</p>
+          <div class="social-links">
+            <!-- Facebook -->
+            <a href="#" class="social-link" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <!-- Instagram -->
+            <a href="#" class="social-link" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <!-- Twitter / X -->
+            <a href="#" class="social-link" aria-label="Twitter">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+            <!-- YouTube -->
+            <a href="#" class="social-link" aria-label="YouTube">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="#0a0f1c"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-heading">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#rooms">Rooms & Suites</a></li>
+            <li><a href="#amenities">Amenities</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-heading">Services</h4>
+          <ul class="footer-links">
+            <li><a href="#rooms">Book a Room</a></li>
+            <li><a href="#contact">Airport Shuttle</a></li>
+            <li><a href="#contact">Event Spaces</a></li>
+            <li><a href="#contact">Restaurant</a></li>
+            <li><a href="#contact">Fitness Center</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-heading">Contact Info</h4>
+          <ul class="footer-contact">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="16" height="16"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Station Road, Dharwad – 580001
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="16" height="16"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13 19.79 19.79 0 0 1 1.61 4.38 2 2 0 0 1 3.58 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.17 6.17l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              +91 836 000 1234
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="16" height="16"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              reservations@hoysalahotel.com
+            </li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2025 Hoysala Hotel, Dharwad. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms & Conditions</a>
+          <a href="#">Cancellation Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top button -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
